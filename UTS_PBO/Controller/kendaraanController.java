@@ -1,11 +1,11 @@
 package Controller;
 
 import java.util.Scanner;
-import Models.Mobil;
-import Models.Truk;
-import Models.Pesawat;
-import Models.Helicopter;
-import Views.Menu;
+import models.Mobil;
+import models.Truk;
+import models.Pesawat;
+import models.Helicopter;
+import views.Menu;
 
 public class kendaraanController {
     static Scanner sc = new Scanner(System.in);
@@ -22,12 +22,12 @@ public class kendaraanController {
         String Car_name = sc.nextLine();
         int ban = 4;
 
-        Kendaraan A = new Mobil(bahanBakar, People, Car_name, ban) {};
+        models.Kendaraan A = new Mobil(bahanBakar, People, Car_name, ban) {};
         A.printData();
-        Kendaraan.addObject(A);
+        models.Kendaraan.addObject(A);
 
         System.out.println("Kendaraan berhasil ditambahkan ke ArrayList!");
-        System.out.println("Total Kendaraan sekarang: " + Kendaraan.getObjectCount());
+        System.out.println("Total Kendaraan sekarang: " + models.Kendaraan.getObjectCount());
         System.out.println();
         menu.menu();
     }
@@ -42,12 +42,12 @@ public class kendaraanController {
         System.out.println("Berapa Ban yang ada di truk ? :");
         int ban = sc.nextInt();
 
-        Kendaraan B = new Truk(bahanBakar, People, Car_name, ban) {};
-        A.printData();
-        Kendaraan.addObject(B);
+        models.Kendaraan B = new Truk(bahanBakar, People, Car_name, ban) {};
+        B.printData();
+        models.Kendaraan.addObject(B);
 
         System.out.println("Kendaraan berhasil ditambahkan ke ArrayList!");
-        System.out.println("Total Kendaraan sekarang: " + Kendaraan.getObjectCount());
+        System.out.println("Total Kendaraan sekarang: " + models.Kendaraan.getObjectCount());
         System.out.println();
         menu.menu();
     }
@@ -65,12 +65,12 @@ public class kendaraanController {
         System.out.println("Jumblah baling Baling : ");
         int Baling = sc.nextInt();
 
-        Kendaraan C = new Helicopter(bahanBakar, People, Car_name, ban, Baling) {};
-        A.printData();
-        Kendaraan.addObject(C);
+        models.Kendaraan C = new Helicopter(bahanBakar, People, Car_name, ban, Baling) {};
+        C.printData();
+        models.Kendaraan.addObject(C);
 
         System.out.println("Kendaraan berhasil ditambahkan ke ArrayList!");
-        System.out.println("Total Kendaraan sekarang: " + Kendaraan.getObjectCount());
+        System.out.println("Total Kendaraan sekarang: " + models.Kendaraan.getObjectCount());
         System.out.println();
         menu.menu();
     }
@@ -90,18 +90,18 @@ public class kendaraanController {
 
         int ban = 4;
 
-        Kendaraan D = new Mobil(bahanBakar, People, Car_name, ban, Tempur) {};
-        A.printData();
-        Kendaraan.addObject(D);
+        models.Kendaraan D = new Mobil(bahanBakar, People, Car_name, ban, Tempur) {};
+        D.printData();
+        modles.Kendaraan.addObject(D);
 
         System.out.println("Kendaraan berhasil ditambahkan ke ArrayList!");
-        System.out.println("Total Kendaraan sekarang: " + Kendaraan.getObjectCount());
+        System.out.println("Total Kendaraan sekarang: " + models.Kendaraan.getObjectCount());
         System.out.println();
         menu.menu();
     }
 
     public static void printAll(){
-        Kendaraan.printAllObjects();
+        models.Kendaraan.printAllObjects();
         menu.menu();
     }
 }
